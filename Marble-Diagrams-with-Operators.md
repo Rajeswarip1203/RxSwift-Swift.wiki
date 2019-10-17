@@ -36,7 +36,7 @@ If you just want to emit next Events if the value changed from previous ones you
 ### 8. StartWith(): 
 If you want an Observable to emit a specific sequence of items before it begins emitting the items normally expected from it, use the startWith operator.
 
-![] (https://miro.medium.com/max/1500/1*r8JwfAjyrvJKM0PqchNiXg.png)
+![](https://miro.medium.com/max/1500/1*r8JwfAjyrvJKM0PqchNiXg.png)
 
 ### 9. Merge() :
 You can combine the output of multiple Observables so that they act like a single Observable, by using the Merge operator.
