@@ -26,3 +26,25 @@ Imagine an Observable Sequence that consists of objects that are themselves Obse
 ### 6. Scan(): 
 Scan starts with an initial seed value and is used to aggregate values just like reduce in Swift.
 
+![](https://miro.medium.com/max/750/1*EM6Goaram46b3JzvptJhhw.png)
+
+### 7. DistinctUntilChanged() :
+If you just want to emit next Events if the value changed from previous ones you need to use distinctUntilChanged.
+
+![](https://miro.medium.com/max/1500/1*jZI0i4_XbT_YVnR-mz-Aaw.png)
+
+### 8. StartWith(): 
+If you want an Observable to emit a specific sequence of items before it begins emitting the items normally expected from it, use the startWith operator.
+
+![] (https://miro.medium.com/max/1500/1*r8JwfAjyrvJKM0PqchNiXg.png)
+
+### 9. Merge() :
+You can combine the output of multiple Observables so that they act like a single Observable, by using the Merge operator.
+
+![](https://miro.medium.com/max/1500/1*ARwzMPTFUptBXSyuv1THTA.png)
+
+### 10. Zip() :
+You use the Zip method if you want to merge items emitted by different observable sequences to one observable sequence.
+
+![](https://miro.medium.com/max/1500/1*ddPtQlF3uI6PwBbCG-rhcw.png)
+
